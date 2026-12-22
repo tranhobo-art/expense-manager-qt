@@ -1,0 +1,36 @@
+# Build artifacts
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+Makefile
+cmake_install.cmake
+CTestTestfile.cmake
+
+# Compiled binaries and objects
+*.exe
+*.dll
+*.so
+*.dylib
+*.o
+*.obj
+*.a
+*.lib
+*.pdb
+
+# IDE & Editor settings
+.vscode/
+.idea/
+compile_commands.json
+*.user
+*.suo
+
+# Local runtime data (auto-seeded on first launch)
+data/expenses_data.json
+data/*.bak.json
+
+# OS temporary files
+Thumbs.db
+Desktop.ini
+.DS_Store
+*~
